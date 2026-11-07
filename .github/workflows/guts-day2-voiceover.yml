@@ -28,7 +28,7 @@ jobs:
       - name: O'zbekcha diktor ovozini qo'shish
         working-directory: guts-day2
         env:
-          BG_VOLUME: "0.55"
+          BG_VOLUME: "0.5"
         run: python ../guts-day1/narrate.py --video guts-2-kun-jonli.mp4 --srt guts-2-kun-subtitr.srt --out out/guts-2-kun-ovozli.mp4
       - uses: actions/upload-artifact@v4
         with:
