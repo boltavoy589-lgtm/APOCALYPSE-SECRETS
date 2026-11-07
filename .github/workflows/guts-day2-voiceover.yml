@@ -1,0 +1,44 @@
+name: Guts 2-kun ovoz qo'shish
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "guts-day2/*.srt"
+      - "guts-day2/*.mp4"
+      - ".github/workflows/guts-day2-voiceover.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  voiceover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - run: pip install edge-tts gTTS
+      - name: O'zbekcha diktor ovozini qo'shish
+        working-directory: guts-day2
+        env:
+          BG_VOLUME: "0.55"
+        run: python ../guts-day1/narrate.py --video guts-2-kun-jonli.mp4 --srt guts-2-kun-subtitr.srt --out out/guts-2-kun-ovozli.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: guts-2-kun-ovozli
+          path: guts-day2/out/guts-2-kun-ovozli.mp4
+          if-no-files-found: error
+      - name: Natijani repoga saqlash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add guts-day2/out/guts-2-kun-ovozli.mp4
+          git commit -m "Guts 2-kun: ovozli video [skip ci]" || echo "o'zgarish yo'q"
+          git push

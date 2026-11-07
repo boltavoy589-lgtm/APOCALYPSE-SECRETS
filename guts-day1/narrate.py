@@ -14,7 +14,7 @@ auto: avval edge, bo'lmasa gtts.
 import argparse, asyncio, os, re, subprocess, sys, tempfile
 
 MAX_SPEEDUP = 1.35          # ovoz satr oynasiga sig'masa, eng ko'pi bilan shuncha tezlashtiriladi
-BG_VOLUME = 0.30            # asl musiqa/ovoz diktor ostida
+BG_VOLUME = float(os.environ.get('BG_VOLUME', '0.30'))   # asl musiqa/ovoz diktor ostida
 VOICE_VOLUME = 1.6
 
 
