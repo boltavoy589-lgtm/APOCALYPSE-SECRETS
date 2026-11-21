@@ -1,0 +1,43 @@
+{
+ "title": "Guts — 3-kun",
+ "voice": "uz-UZ-SardorNeural",
+ "scenes": [
+  {"id": "hook", "tag": "03:17", "sub": "ESHIK ORQASIDA", "cues": [
+   {"text": "Soat uch o'n yetti. Tun. Eshigim orqasida kimdir mening ismimni pichirladi."},
+   {"text": "Guts... ochsang-chi... bu men.", "voice": "uz-UZ-MadinaNeural"},
+   {"text": "Bu ovoz onamning ovozi edi. Lekin onam uch kun oldin shaharning narigi chetida qolib ketgan edi."},
+   {"text": "Men eshikni ochmadim. Aynan shu qaror meni tirik qoldirdi. Hozir nima uchun ekanini aytaman."}]},
+  {"id": "promise", "tag": "3-KUN", "sub": "5 QOIDA VA 1 TUZOQ", "cues": [
+   {"text": "Men Guts. Bu omon qolishning uchinchi kuni."},
+   {"text": "Bugun besh qoida va bitta o'lik tuzoq. Tuzoqni birinchi marta ko'rgan odamning deyarli hammasi unga tushadi."},
+   {"text": "Oxirigacha qoling, chunki eng muhim sir videoning eng oxirida. Boshladik."}]},
+  {"id": "listen", "tag": "1-QOIDA", "sub": "QULOQ SOL", "cues": [
+   {"text": "Birinchi qoida. Chiqishdan oldin qirq besh soniya jim tur va eshikka quloq sol."},
+   {"text": "Qadam tovushi, hansirash, sudralgan oyoqlar. Hammasini eshitasan. Biror narsa eshitsang, chiqma."}]},
+  {"id": "light", "tag": "2-QOIDA", "sub": "NURNI BOSHQAR", "cues": [
+   {"text": "Ikkinchi qoida. Fonar sening do'sting, lekin seni eng tez sotib yuboradigan do'sting ham."},
+   {"text": "Nurni pastga qarat, kaftingni ustiga qo'yib yorug'likni pasaytir. Zaxira batareya doim cho'ntagingda bo'lsin."},
+   {"text": "Nurni faqat ikki soniyaga yoq, keyin o'chir."}]},
+  {"id": "stairs", "tag": "3-QOIDA", "sub": "ZINAPOYA", "cues": [
+   {"text": "Uchinchi qoida. Zinapoyada devorga yaqin yur, qadamni oyoq uchida bos."},
+   {"text": "O'rtadagi bo'shliq eng tovushli joy. Pastdagi har bir tovush yuqoriga yetib keladi."},
+   {"text": "Har qavatda to'xta, nafasingni ushla, o'n soniya tingla. Shu o'n soniya meni bir necha marta qutqardi."},
+   {"text": "To'xta. Pastda nimadir qimirladi. Nafas olma."},
+   {"text": "U ketdi. Davom etamiz."}]},
+  {"id": "pack", "tag": "4-QOIDA", "sub": "YENGIL YUR", "cues": [
+   {"text": "To'rtinchi qoida. Ryukzak yengil bo'lsin. Og'ir yuk seni sekinlashtiradi, sekinlik esa o'lim."},
+   {"text": "Suv, dori, hujjat, batareya, issiq kiyim. Qolgan hamma narsani tashla."}]},
+  {"id": "trap", "tag": "5-QOIDA", "sub": "TUZOQ", "cues": [
+   {"text": "Beshinchi qoida. Va mana tuzoq. Podvalda yana o'sha ovozni eshitdim."},
+   {"text": "Guts! Bu men, onang. Bu yoqqa kel, men shu yerdaman.", "voice": "uz-UZ-MadinaNeural"},
+   {"text": "Yuragim to'xtab qoldi. Lekin men bir narsani esladim: oila bilan oldindan kelishilgan kod so'z."},
+   {"text": "Kod so'z faqat siz va oilangiz biladigan oddiy bir so'z. Tanish ovoz uni bilmasa, u sizning odamingiz emas."},
+   {"text": "Men so'radim: kod so'z nima? Sukunat. Keyin pastdan o'nlab oyoqlar tovushi eshitildi."}]},
+  {"id": "run", "tag": "QOCHISH", "sub": "ORQAGA QARAMA", "cues": [
+   {"text": "Ular tovushga qarab kelayotgan edi. Men yugurdim. Orqamga qaramadim."},
+   {"text": "Oldinda yorug'lik chizig'i ko'rindi. Chiqish yoki yana bir tuzoqmi? Bilmayman."}]},
+  {"id": "end", "tag": "3-KUN TUGADI", "sub": "OBUNA BO'LING", "cues": [
+   {"text": "Tanish ovoz sizni chaqirsa, nima qilasiz? Izohda yozing."},
+   {"text": "To'rtinchi kunda hammasi oydinlashadi. Obuna bo'ling, chunki bundan keyin yolg'iz qolmaysiz."}]}
+ ]
+}

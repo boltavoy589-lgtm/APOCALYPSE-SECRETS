@@ -1,0 +1,30 @@
+name: Guts 3-kun diktor ovozi
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "guts-day3/script.json"
+      - "guts-day3/tts.py"
+      - ".github/workflows/guts-day3-tts.yml"
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install edge-tts gTTS
+      - run: python guts-day3/tts.py
+      - name: Natijani repoga saqlash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add guts-day3
+          git commit -m "Guts 3-kun: diktor ovozi va so'z vaqtlari [skip ci]" || echo "o'zgarish yo'q"
+          git pull --rebase -q origin main
+          git push
