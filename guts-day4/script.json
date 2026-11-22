@@ -1,0 +1,38 @@
+{
+ "title": "Guts — 4-kun",
+ "voice": "uz-UZ-SardorNeural",
+ "scenes": [
+  {"id": "hook", "tag": "TONG", "sub": "TELEFON JIRINGLADI", "cues": [
+   {"text": "Uch kundan beri telefonim o'chiq edi. Bugun tongda u o'zi yoqildi."},
+   {"text": "Guts... tezroq kel... zombilar eshik oldida... iltimos...", "voice": "uz-UZ-MadinaNeural"},
+   {"text": "Ekranda bitta so'z yozilgan edi. Ona. Lekin kecha shu ovoz meni o'lim og'ziga olib borgan edi."},
+   {"text": "Men tugmani bosdimmi? Hozir hammasini ko'rasiz. Faqat oxirigacha qoling."}]},
+  {"id": "promise", "tag": "4-KUN", "sub": "3 HAQIQAT", "cues": [
+   {"text": "Men Guts. Bu omon qolishning to'rtinchi kuni."},
+   {"text": "Bugun men uchta dahshatli haqiqatni bilib oldim."},
+   {"text": "Birinchisi, zombilar ovozni nusxalaydi. Ikkinchisi, ularning boshlig'i bor. Uchinchisi eng yomoni. Uni faqat oxirida aytaman."}]},
+  {"id": "voice", "tag": "1-HAQIQAT", "sub": "OVOZGA ISHONMA", "cues": [
+   {"text": "Men ko'chaga chiqdim. Mashinalar o'chiq, derazalar sinib yotardi. Shahar jim edi. Haddan tashqari jim."},
+   {"text": "Telefon yana jiringladi. Men javob bermadim. Buning o'rniga bitta savol yozdim. Onamning sevimli taomi nima?"},
+   {"text": "Javob darrov keldi. Palov. Men to'xtab qoldim. Chunki onam palovni umuman yoqtirmasdi."},
+   {"text": "Demak, bu onam emas. Ular ovozni yozib oladi, keyin undan o'lja ovlash uchun foydalanadi."}]},
+  {"id": "chase", "tag": "2-HAQIQAT", "sub": "BOSHLIQ BOR", "cues": [
+   {"text": "Orqamdan yengil qadamlar eshitildi. Bu oddiy zombi emas edi."},
+   {"text": "U tez edi. Juda tez. Men yugurdim, lekin u har soniyada yaqinlashardi."},
+   {"text": "Va shunda men dahshatli narsani payqadim. U meni quvmayotgan edi. U meni qayergadir haydayotgan edi."}]},
+  {"id": "tank", "tag": "BINO", "sub": "KATTA ZOMBI", "cues": [
+   {"text": "Men eng yaqin binoga kirib oldim. Eshikni yopdim. Lekin koridorda kimdir turardi."},
+   {"text": "Katta. Ulkan. Bosh barmog'idek yelkalari eshikni to'sib turardi."},
+   {"text": "U yugurmadi. U hujum ham qilmadi. U shunchaki menga qarab turdi. Xuddi meni kutib turgandek."},
+   {"text": "To'xta. Nafas olma. Uning qo'lida eski radio bor edi."}]},
+  {"id": "reveal", "tag": "3-HAQIQAT", "sub": "RADIO", "cues": [
+   {"text": "Radiodan ona ovozi eshitildi. Bu safar telefon emas. Radio. Zombi uni ushlab turardi."},
+   {"text": "Guts... men shu yerdaman... tezroq kel...", "voice": "uz-UZ-MadinaNeural"},
+   {"text": "Men tushundim. Zombi ovozni o'zi yaratmaydi. U faqat eshitgan ovozni takrorlaydi."},
+   {"text": "Demak, onam bir paytlar shu yerda bo'lgan. Ular uning ovozini eshitgan. Va uning ovozi hali ham yangi."},
+   {"text": "Bu shuni anglatadiki, onam hali tirik bo'lishi mumkin."}]},
+  {"id": "end", "tag": "4-KUN TUGADI", "sub": "ONAM QAYERDA?", "cues": [
+   {"text": "Siz nima deb o'ylaysiz? Onam tirikmi yoki bu yana tuzoqmi? Izohda yozing."},
+   {"text": "Obuna bo'ling. Beshinchi kunda men onamni topaman. Yoki u meni topadi."}]}
+ ]
+}
